@@ -1,0 +1,7 @@
+{
+  "name": "Snowa Cafe - Authentic Korean Shaved Ice & Bakery",
+  "description": "A modern, aesthetic web application for Snowa Cafe in Germantown, TN, featuring a full menu, interactive AI assistant for pairings, and location details.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
